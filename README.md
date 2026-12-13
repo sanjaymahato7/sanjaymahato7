@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning **Nodejs(Express),React.js,MongoDB, C++, Java**
 
-- 👨‍💻 All of my projects are available at [https://www.sanjaymahato123.com.np/](https://www.sanjaymahato123.com.np/)
+- 👨‍💻 All of my projects are available at [https://ersanjayportfolio.netlify.app/](https://ersanjayportfolio.netlify.app/)
 
 - ⌨ I regularly practice coding [C++ and FullStact](C++ and FullStact)
 
